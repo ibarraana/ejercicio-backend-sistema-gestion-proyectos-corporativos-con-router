@@ -20,6 +20,6 @@ const startServer = async () => {
   } catch (error) {
     console.error('💥 Error fatal:', error)
   }
-};
+}
 
 startServer()
